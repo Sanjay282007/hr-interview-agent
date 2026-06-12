@@ -1,0 +1,1 @@
+# Modular agent definition for candidate_scoring

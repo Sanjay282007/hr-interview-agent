@@ -1,0 +1,1 @@
+# Modular agent definition for resume_analyzer

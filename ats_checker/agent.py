@@ -1,0 +1,1 @@
+# Modular agent definition for ats_checker
